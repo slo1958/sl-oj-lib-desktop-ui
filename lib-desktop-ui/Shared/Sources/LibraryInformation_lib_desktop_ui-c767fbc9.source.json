@@ -1,0 +1,16 @@
+{
+  "Version": 8,
+  "Name": "LibraryInformation_lib_desktop_ui",
+  "Id": "c767fbc9-585f-492e-a2e1-1a8d99f19f2f",
+  "Kind": "Module",
+  "BuildScope": "Application",
+  "Namespace": "",
+  "Folder": "sl-oj-lib-desktop-ui",
+  "ParentModule": "",
+  "ParentModuleId": "",
+  "AvailableInDesigner": false,
+  "CodeFile": "LibraryInformation_lib_desktop_ui-c767fbc9.objobasic",
+  "LayoutFile": "",
+  "Notes": [],
+  "InspectorBehaviour": []
+}
