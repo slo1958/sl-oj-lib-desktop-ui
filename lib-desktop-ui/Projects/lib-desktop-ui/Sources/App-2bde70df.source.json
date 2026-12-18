@@ -1,0 +1,16 @@
+{
+  "Version": 8,
+  "Name": "App",
+  "Id": "2bde70df-9342-467d-aa76-e38ae6415e2c",
+  "Kind": "Class",
+  "BuildScope": "Application",
+  "Namespace": "",
+  "Folder": "",
+  "ParentModule": "",
+  "ParentModuleId": "",
+  "AvailableInDesigner": false,
+  "CodeFile": "App-2bde70df.objobasic",
+  "LayoutFile": "",
+  "Notes": [],
+  "InspectorBehaviour": []
+}

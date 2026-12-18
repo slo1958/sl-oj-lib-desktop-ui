@@ -1,0 +1,25 @@
+Class Window1 Inherits Window
+
+    Event Opening()
+    HierarchicalListBox1.AddRow("Area")
+    HierarchicalListBox1.AddRow("Customers")
+    HierarchicalListBox1.AddRow("Products")
+    HierarchicalListBox1.AddRow("delta")
+
+    HierarchicalListBox1.ColumnCount = 3
+
+    HierarchicalListBox1.AddRowChild(1, "Customer Group")
+    HierarchicalListBox1.AddRowChild(1, "Customer Sold to")
+    HierarchicalListBox1.AddRowChild(1, "Customer Ship to")
+
+    HierarchicalListBox1.AddRowChild(2, "Product Group")
+    HierarchicalListBox1.AddRowChild(2, "Product")
+    HierarchicalListBox1.AddRowChild(2, "SKU")
+
+
+    HierarchicalListBox1.AddRowChild(3, "SubDelta1")
+    HierarchicalListBox1.AddRowChild(3, "SubDelta2")
+    HierarchicalListBox1.ShowChildrenInColumn(2)
+
+    End Event
+End Class

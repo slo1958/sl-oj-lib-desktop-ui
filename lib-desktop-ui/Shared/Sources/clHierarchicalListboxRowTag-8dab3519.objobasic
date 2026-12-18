@@ -1,0 +1,18 @@
+Protected Class clHierarchicalListboxRowTag
+
+    Public Property UserRowTag As object = Nothing
+    Public Sub AddChild(v As string)
+    Self.Children.Append(v)
+
+
+    End Sub
+    Public Property Level As integer = 0
+    Public Property Children() As String
+    Public Property IsExpanded As Boolean = false
+    Public Constructor(IsChild As Boolean)
+    Self.ChildFlag = IsChild
+
+
+    End Constructor
+    Public Property ChildFlag As Boolean = false
+End Class

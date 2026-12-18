@@ -1,0 +1,20 @@
+{
+  "Version": 8,
+  "Id": "61132145-9172-4440-9087-db8ab46989e1",
+  "Name": "lib-desktop-ui",
+  "LastSavedStudioVersion": "26.12.2",
+  "ActiveProject": "lib-desktop-ui",
+  "ApplicationProjectId": "4785b96d-4324-4395-be8a-31ba460cdeed",
+  "Projects": [
+    {
+      "Id": "4785b96d-4324-4395-be8a-31ba460cdeed",
+      "Path": "Projects/lib-desktop-ui",
+      "Name": "lib-desktop-ui",
+      "Type": "Desktop"
+    }
+  ],
+  "EmptyFolders": [
+    "sl-oj-lib-desktop-ui"
+  ],
+  "AiCustomInstructions": ""
+}
